@@ -1,0 +1,27 @@
+{
+  "global": {
+    "exposure_rate": {
+      "value": 0.62,
+      "confidence": 0.74,
+      "note": "Cross-portfolio baseline from prior incidents."
+    },
+    "detection_failure_rate": 0.18
+  },
+  "risks": {
+    "ai_model_hallucination": {
+      "trigger_probability": {
+        "value": 0.27,
+        "confidence": 0.68,
+        "note": "Observed trigger frequency in production logs."
+      }
+    },
+    "supply_chain_disruption": {
+      "trigger_probability": 0.22,
+      "vulnerability_level": {
+        "value": 0.41,
+        "confidence": 0.72,
+        "note": "Dependency concentration estimate."
+      }
+    }
+  }
+}

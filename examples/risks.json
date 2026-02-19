@@ -1,0 +1,12 @@
+[
+  {
+    "id": "ai_model_hallucination",
+    "name": "AI model hallucination",
+    "description": "Incorrect factual output in a customer-facing assistant."
+  },
+  {
+    "id": "supply_chain_disruption",
+    "name": "Supply chain disruption",
+    "description": "Critical supplier delay causing missed production windows."
+  }
+]
